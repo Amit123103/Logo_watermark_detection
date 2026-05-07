@@ -1,7 +1,7 @@
 ultralytics>=8.1.0
 torch>=2.2.0
 torchvision
-opencv-python
+opencv-python-headless
 streamlit
 numpy
 albumentations
